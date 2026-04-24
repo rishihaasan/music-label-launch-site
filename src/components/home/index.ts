@@ -1,0 +1,11 @@
+export { AboutSection } from "./sections/about-section";
+export { FeaturedVideosSection } from "./sections/featured-videos-section";
+export { Footer } from "./sections/footer";
+export { HeroSection } from "./sections/hero-section";
+export { LatestReleaseSection } from "./sections/latest-release-section";
+export { MediaCard } from "./media-card";
+export { MerchSection } from "./sections/merch-section";
+export { NewsletterSection } from "./sections/newsletter-section";
+export { TickerBand } from "./sections/ticker-band";
+export { TourSection } from "./sections/tour-section";
+export { TopNav } from "./top-nav";
